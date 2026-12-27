@@ -251,7 +251,7 @@ DATABASE_URL=postgresql://postgres:tu_password@localhost:5432/price_tracker
 
 ## Despliegue a Producción
 
-### Backend (Railway/Render/DigitalOcean)
+### Backend (Railway/DigitalOcean)
 
 1. Conecta tu repositorio Git
 2. Configura variables de entorno:

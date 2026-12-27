@@ -213,7 +213,7 @@ python -c "import secrets; print(secrets.token_hex(32))"
 
 La aplicación ahora está lista para desplegarse en:
 
-- **Backend**: Railway, Render, DigitalOcean, AWS
+- **Backend**: Railway, DigitalOcean, AWS
 - **Frontend**: Vercel, Netlify, Cloudflare Pages
 - **Base de Datos**: Supabase, Railway, Heroku Postgres
 

@@ -60,7 +60,7 @@ RUN pip install --no-cache-dir -r requirements-production.txt
 # Instala solo el navegador Chromium (sin --with-deps para evitar conflictos)
 RUN playwright install chromium
 
-# Expone el puerto que usará Render
+# Expone el puerto de la aplicación
 EXPOSE 8000
 
 # Comando para iniciar la aplicación (usa PORT si está definido, sino 8000)

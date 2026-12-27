@@ -169,7 +169,6 @@ DEBUG=False
 ### Recomendaciones de hosting
 
 - **Railway**: https://railway.app (Gratis, fácil)
-- **Render**: https://render.com (Gratis, confiable)
 - **Fly.io**: https://fly.io (Gratis hasta cierto límite)
 
 ## Exportar Documentación

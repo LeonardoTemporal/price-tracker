@@ -135,5 +135,5 @@ Una vez que PostgreSQL esté funcionando, ¡tu app estará lista para producció
 
 Puedes desplegarla en:
 - **Frontend**: Vercel, Netlify
-- **Backend**: Railway, Render, Fly.io
+- **Backend**: Railway, Fly.io
 - **Base de Datos**: Ya está en Supabase/Railway
